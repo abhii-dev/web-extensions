@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Website Highlight Saver</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="whs-header">
+        <h1 class="whs-title">Saved Highlights</h1>
+      </header>
+
+      <section class="whs-controls">
+        <p class="whs-tip">Highlights are stored locally on this browser.</p>
+      </section>
+
+      <section id="summarySection" class="whs-summary hidden">
+        <h2 class="whs-subtitle">AI Summary</h2>
+        <div id="summaryText" class="whs-summary-text"></div>
+      </section>
+
+      <section class="whs-list-wrapper">
+        <ul id="highlightList" class="whs-list"></ul>
+      </section>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
